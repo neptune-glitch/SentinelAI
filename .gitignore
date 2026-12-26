@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+models/*
+!models/.gitkeep
+data/KDDTrain+.txt
+data/KDDTest+.txt
