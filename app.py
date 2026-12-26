@@ -18,7 +18,7 @@ KNOWLEDGE_PATH = ROOT / "knowledge"
 CHROMA_PATH = ROOT / "models" / "chroma"
 
 load_dotenv(ROOT / ".env")
-st.set_page_config(page_title="SentinelAI", page_icon="???", layout="wide")
+st.set_page_config(page_title="SentinelAI", page_icon="🛡️", layout="wide")
 
 
 @st.cache_resource

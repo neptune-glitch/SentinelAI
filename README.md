@@ -13,8 +13,7 @@ Use Python 3.10 or newer. From this folder, install the dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Download the NSL-KDD train and test files into `data/` and verify their
-checksums:
+Download the NSL-KDD train and test files into `data/`:
 
 ```text
 data/KDDTrain+.txt
@@ -65,3 +64,17 @@ and retrieved notes are sent to Gemini; uploaded connection rows are not sent.
 The classifier's broad class prediction is a triage signal, not proof of an
 incident. Verify alerts against authorized telemetry and your environment
 before taking action.
+
+## Results (KDDTest+, 22,544 records)
+
+| Class | Precision | Recall |
+|---|---|---|
+| normal | 0.63 | 0.97 |
+| DoS | 0.96 | 0.77 |
+| Probe | 0.86 | 0.59 |
+| R2L | 0.83 | 0.01 |
+| U2R | 0.33 | 0.01 |
+
+Accuracy: 73.7%, macro F1: 0.47.
+
+**Limitations:** R2L and U2R attacks are mostly missed. NSL-KDD is an old benchmark, and the app analyses uploaded files, not live traffic.
